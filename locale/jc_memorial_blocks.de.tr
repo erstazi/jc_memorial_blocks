@@ -1,0 +1,13 @@
+# textdomain: jc_memorial_blocks
+2025 Memorial Block=Gedenkblock 2025
+2026 Memorial Block=Gedenkblock 2026
+Enable or disable memorial block sounds.=Gedenkblock-Sounds aktivieren oder deaktivieren.
+Player not found.=Spieler nicht gefunden.
+Memorial block sounds disabled.=Gedenkblock-Sounds deaktiviert.
+Memorial block sounds enabled.=Gedenkblock-Sounds aktiviert.
+Usage: /memorial_sounds <on|off>=Verwendung: /memorial_sounds <on|off>
+Memorial block sounds can be disabled with /memorial_sounds off.=Die Sounds der Gedenkblöcke können mit /memorial_sounds off deaktiviert werden.
+This setting is saved after you leave the game.=Diese Einstellung wird gespeichert, nachdem du das Spiel verlassen hast.
+Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Stelle dies in der Stadt auf, um zu zeigen, dass du das originale Just Test liebst. DENK AN DEN TEST!
+This is a dedication block to your ideas, your server, and you.=Dieser Block ist deinen Ideen, deinem Server und dir gewidmet.
+WE MISS AND LOVE YOU!=WIR VERMISSEN DICH UND HABEN DICH LIEB!
