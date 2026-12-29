@@ -1,13 +1,18 @@
 # textdomain: jc_memorial_blocks
-2025 Memorial Block=Gedenkblok 2025
-2026 Memorial Block=Gedenkblok 2026
-Enable or disable memorial block sounds.=Gedenkblokgeluiden in- of uitschakelen.
+2025 Memorial Block=2025 Herdenkingsblok
+2026 Memorial Block=2026 Herdenkingsblok
+2027 Memorial Block=2027 Herdenkingsblok
+Enable or disable memorial block sounds.=Geluiden van herdenkingsblokken in- of uitschakelen.
 Player not found.=Speler niet gevonden.
-Memorial block sounds disabled.=Gedenkblokgeluiden uitgeschakeld.
-Memorial block sounds enabled.=Gedenkblokgeluiden ingeschakeld.
+Memorial block sounds disabled.=Geluiden van herdenkingsblokken uitgeschakeld.
+Memorial block sounds enabled.=Geluiden van herdenkingsblokken ingeschakeld.
 Usage: /memorial_sounds <on|off>=Gebruik: /memorial_sounds <on|off>
-Memorial block sounds can be disabled with /memorial_sounds off.=De geluiden van de gedenkblokken kunnen worden uitgeschakeld met /memorial_sounds off.
+Memorial block sounds can be disabled with /memorial_sounds off.=Geluiden van herdenkingsblokken kunnen worden uitgeschakeld met /memorial_sounds off.
 This setting is saved after you leave the game.=Deze instelling wordt opgeslagen nadat je het spel verlaat.
-Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Zet dit in de stad om te laten zien dat je van de originele Just Test houdt. ONTHOUD DE TEST!
-This is a dedication block to your ideas, your server, and you.=Dit is een eerbetoon aan jouw ideeën, jouw server en jou.
-WE MISS AND LOVE YOU!=WE MISSEN JE EN HOUDEN VAN JE!
+Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Laat dit in de stad zien om te tonen hoeveel je van het originele Just Test houdt. VERGEET DE TEST NIET.
+This is a dedication block to your ideas, your server, and you.=Dit is een herdenkingsblok voor jouw ideeën, jouw server en jou.
+WE MISS AND LOVE YOU!=WE MISSEN EN HOUDEN VAN JULLIE!
+Your name is now hidden until you leave the server.=Je naam is nu verborgen totdat je de server verlaat.
+Memorial countdown cancelled.=De herdenkingsteller is geannuleerd.
+Your name will be hidden in 5 seconds. Step away to cancel.=Je naam wordt over 5 seconden verborgen. Loop weg om te annuleren.
+Your name will be hidden in @1 seconds.=Je naam wordt over @1 seconden verborgen.

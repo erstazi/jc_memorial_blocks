@@ -11,6 +11,9 @@ msgstr "2025 Memorial Block"
 msgid "2026 Memorial Block"
 msgstr "2026 Memorial Block"
 
+msgid "2027 Memorial Block"
+msgstr "2027 Memorial Block"
+
 msgid "Enable or disable memorial block sounds."
 msgstr "Enable or disable memorial block sounds."
 
@@ -40,3 +43,15 @@ msgstr "This is a dedication block to your ideas, your server, and you."
 
 msgid "WE MISS AND LOVE YOU!"
 msgstr "WE MISS AND LOVE YOU!"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "Your name is now hidden until you leave the server."
+
+msgid "Memorial countdown cancelled."
+msgstr "Memorial countdown cancelled."
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "Your name will be hidden in 5 seconds. Step away to cancel."
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "Your name will be hidden in @1 seconds."

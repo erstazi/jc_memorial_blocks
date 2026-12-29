@@ -6,37 +6,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "2025 Memorial Block"
-msgstr "Gedenkblok 2025"
+msgstr "2025 Herdenkingsblok"
 
 msgid "2026 Memorial Block"
-msgstr "Gedenkblok 2026"
+msgstr "2026 Herdenkingsblok"
+
+msgid "2027 Memorial Block"
+msgstr "2027 Herdenkingsblok"
 
 msgid "Enable or disable memorial block sounds."
-msgstr "Gedenkblokgeluiden in- of uitschakelen."
+msgstr "Geluiden van herdenkingsblokken in- of uitschakelen."
 
 msgid "Player not found."
 msgstr "Speler niet gevonden."
 
 msgid "Memorial block sounds disabled."
-msgstr "Gedenkblokgeluiden uitgeschakeld."
+msgstr "Geluiden van herdenkingsblokken uitgeschakeld."
 
 msgid "Memorial block sounds enabled."
-msgstr "Gedenkblokgeluiden ingeschakeld."
+msgstr "Geluiden van herdenkingsblokken ingeschakeld."
 
 msgid "Usage: /memorial_sounds <on|off>"
 msgstr "Gebruik: /memorial_sounds <on|off>"
 
 msgid "Memorial block sounds can be disabled with /memorial_sounds off."
-msgstr "De geluiden van de gedenkblokken kunnen worden uitgeschakeld met /memorial_sounds off."
+msgstr "Geluiden van herdenkingsblokken kunnen worden uitgeschakeld met /memorial_sounds off."
 
 msgid "This setting is saved after you leave the game."
 msgstr "Deze instelling wordt opgeslagen nadat je het spel verlaat."
 
 msgid "Show this around town to show you love the original Just Test. REMEMBER THE TEST."
-msgstr "Zet dit in de stad om te laten zien dat je van de originele Just Test houdt. ONTHOUD DE TEST!"
+msgstr "Laat dit in de stad zien om te tonen hoeveel je van het originele Just Test houdt. VERGEET DE TEST NIET."
 
 msgid "This is a dedication block to your ideas, your server, and you."
-msgstr "Dit is een eerbetoon aan jouw ideeën, jouw server en jou."
+msgstr "Dit is een herdenkingsblok voor jouw ideeën, jouw server en jou."
 
 msgid "WE MISS AND LOVE YOU!"
-msgstr "WE MISSEN JE EN HOUDEN VAN JE!"
+msgstr "WE MISSEN EN HOUDEN VAN JULLIE!"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "Je naam is nu verborgen totdat je de server verlaat."
+
+msgid "Memorial countdown cancelled."
+msgstr "De herdenkingsteller is geannuleerd."
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "Je naam wordt over 5 seconden verborgen. Loop weg om te annuleren."
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "Je naam wordt over @1 seconden verborgen."

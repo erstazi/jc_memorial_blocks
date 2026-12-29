@@ -6,10 +6,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "2025 Memorial Block"
-msgstr "Пам'ятний блок 2025 року"
+msgstr "Пам'ятний блок 2025"
 
 msgid "2026 Memorial Block"
-msgstr "Пам'ятний блок 2026 року"
+msgstr "Пам'ятний блок 2026"
+
+msgid "2027 Memorial Block"
+msgstr "Пам'ятний блок 2027"
 
 msgid "Enable or disable memorial block sounds."
 msgstr "Увімкнути або вимкнути звуки пам'ятних блоків."
@@ -27,16 +30,28 @@ msgid "Usage: /memorial_sounds <on|off>"
 msgstr "Використання: /memorial_sounds <on|off>"
 
 msgid "Memorial block sounds can be disabled with /memorial_sounds off."
-msgstr "Звуки пам'ятних блоків можна вимкнути за допомогою /memorial_sounds off."
+msgstr "Звуки пам'ятних блоків можна вимкнути командою /memorial_sounds off."
 
 msgid "This setting is saved after you leave the game."
 msgstr "Це налаштування зберігається після виходу з гри."
 
 msgid "Show this around town to show you love the original Just Test. REMEMBER THE TEST."
-msgstr "Розмістіть це в місті, щоб показати свою любов до оригінального Just Test. ПАМ'ЯТАЙТЕ ТЕСТ!"
+msgstr "Покажіть це в місті, щоб продемонструвати свою любов до оригінального Just Test. ПАМ'ЯТАЙТЕ ПРО ТЕСТ."
 
 msgid "This is a dedication block to your ideas, your server, and you."
-msgstr "Цей блок присвячений вашим ідеям, вашому серверу та вам."
+msgstr "Цей пам'ятний блок присвячений вашим ідеям, вашому серверу та вам."
 
 msgid "WE MISS AND LOVE YOU!"
-msgstr "МИ СУМУЄМО ЗА ВАМИ І ЛЮБИМО ВАС!"
+msgstr "МИ СУМУЄМО ЗА ВАМИ ТА ЛЮБИМО ВАС!"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "Тепер ваше ім'я приховано до виходу із сервера."
+
+msgid "Memorial countdown cancelled."
+msgstr "Зворотний відлік пам'ятника скасовано."
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "Ваше ім'я буде приховано через 5 секунд. Відійдіть, щоб скасувати."
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "Ваше ім'я буде приховано через @1 секунд."

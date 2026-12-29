@@ -1,13 +1,18 @@
 # textdomain: jc_memorial_blocks
-2025 Memorial Block=Памятный блок 2025 года
-2026 Memorial Block=Памятный блок 2026 года
+2025 Memorial Block=Памятный блок 2025
+2026 Memorial Block=Памятный блок 2026
+2027 Memorial Block=Памятный блок 2027
 Enable or disable memorial block sounds.=Включить или отключить звуки памятных блоков.
 Player not found.=Игрок не найден.
 Memorial block sounds disabled.=Звуки памятных блоков отключены.
 Memorial block sounds enabled.=Звуки памятных блоков включены.
 Usage: /memorial_sounds <on|off>=Использование: /memorial_sounds <on|off>
-Memorial block sounds can be disabled with /memorial_sounds off.=Звуки памятных блоков можно отключить с помощью /memorial_sounds off.
+Memorial block sounds can be disabled with /memorial_sounds off.=Звуки памятных блоков можно отключить командой /memorial_sounds off.
 This setting is saved after you leave the game.=Эта настройка сохраняется после выхода из игры.
-Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Разместите это в городе, чтобы показать свою любовь к оригинальному Just Test. ПОМНИТЕ ТЕСТ!
-This is a dedication block to your ideas, your server, and you.=Этот блок посвящён вашим идеям, вашему серверу и вам.
+Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Покажите это в городе, чтобы выразить свою любовь к оригинальному Just Test. ПОМНИТЕ ТЕСТ.
+This is a dedication block to your ideas, your server, and you.=Этот памятный блок посвящён вашим идеям, вашему серверу и вам.
 WE MISS AND LOVE YOU!=МЫ СКУЧАЕМ ПО ВАМ И ЛЮБИМ ВАС!
+Your name is now hidden until you leave the server.=Теперь ваше имя скрыто до выхода с сервера.
+Memorial countdown cancelled.=Обратный отсчёт памятника отменён.
+Your name will be hidden in 5 seconds. Step away to cancel.=Ваше имя будет скрыто через 5 секунд. Отойдите, чтобы отменить.
+Your name will be hidden in @1 seconds.=Ваше имя будет скрыто через @1 секунд.

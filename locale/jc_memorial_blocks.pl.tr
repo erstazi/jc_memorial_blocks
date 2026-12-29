@@ -1,6 +1,7 @@
 # textdomain: jc_memorial_blocks
 2025 Memorial Block=Kamień Pamiątkowy 2025
 2026 Memorial Block=Kamień Pamiątkowy 2026
+2027 Memorial Block=Kamień Pamiątkowy 2027
 Enable or disable memorial block sounds.=Włącz/wyłącz dźwięki kamieni pamiątkowych.
 Player not found.=Nie znaleziono gracza.
 Memorial block sounds disabled.=Dźwięki kamieni pamiątkowych wyłączone.
@@ -11,3 +12,7 @@ This setting is saved after you leave the game.=To ustawienie zostanie zapisane 
 Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Pokaż to w całym mieście, żeby pokazać, że kochasz oryginalny Just Test. PAMIĘTAJ O TESCIE.
 This is a dedication block to your ideas, your server, and you.=To kamień poświęcony Twoim pomysłom, Twojemu serwerowi i Tobie.
 WE MISS AND LOVE YOU!=KOCHAMY CIĘ I TĘSKNIMY ZA TOBĄ!
+Your name is now hidden until you leave the server.=Twoja nazwa gracza jest teraz ukryta, dopóki nie opuścisz serwera.
+Memorial countdown cancelled.=Odliczanie przy kamieniu pamiątkowym zostało anulowane.
+Your name will be hidden in 5 seconds. Step away to cancel.=Twoja nazwa gracza zostanie ukryta za 5 sekund. Odejdź, aby anulować.
+Your name will be hidden in @1 seconds.=Twoja nazwa gracza zostanie ukryta za @1 sekund.

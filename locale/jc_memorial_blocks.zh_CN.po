@@ -6,37 +6,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "2025 Memorial Block"
-msgstr "2025 纪念方块"
+msgstr "2025纪念方块"
 
 msgid "2026 Memorial Block"
-msgstr "2026 纪念方块"
+msgstr "2026纪念方块"
+
+msgid "2027 Memorial Block"
+msgstr "2027纪念方块"
 
 msgid "Enable or disable memorial block sounds."
-msgstr "启用或禁用纪念方块声音。"
+msgstr "启用或禁用纪念方块音效。"
 
 msgid "Player not found."
 msgstr "未找到玩家。"
 
 msgid "Memorial block sounds disabled."
-msgstr "纪念方块声音已禁用。"
+msgstr "纪念方块音效已禁用。"
 
 msgid "Memorial block sounds enabled."
-msgstr "纪念方块声音已启用。"
+msgstr "纪念方块音效已启用。"
 
 msgid "Usage: /memorial_sounds <on|off>"
 msgstr "用法：/memorial_sounds <on|off>"
 
 msgid "Memorial block sounds can be disabled with /memorial_sounds off."
-msgstr "可以使用 /memorial_sounds off 禁用纪念方块声音。"
+msgstr "可以使用 /memorial_sounds off 禁用纪念方块音效。"
 
 msgid "This setting is saved after you leave the game."
-msgstr "此设置会在您离开游戏后保存。"
+msgstr "退出游戏后，此设置将被保存。"
 
 msgid "Show this around town to show you love the original Just Test. REMEMBER THE TEST."
-msgstr "把它展示在城镇各处，以表达您对原版 Just Test 的喜爱。铭记 TEST。"
+msgstr "将它展示在城镇各处，表达你对原版 Just Test 的热爱。铭记这个测试。"
 
 msgid "This is a dedication block to your ideas, your server, and you."
-msgstr "这是一个献给您的创意、您的服务器以及您本人的纪念方块。"
+msgstr "这是一个献给你的创意、你的服务器以及你本人的纪念方块。"
 
 msgid "WE MISS AND LOVE YOU!"
-msgstr "我们想念你，也爱你！"
+msgstr "我们想念你们，也爱着你们！"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "你的名字现在已隐藏，直到你退出服务器。"
+
+msgid "Memorial countdown cancelled."
+msgstr "纪念倒计时已取消。"
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "你的名字将在5秒后隐藏。离开此处即可取消。"
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "你的名字将在@1秒后隐藏。"

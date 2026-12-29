@@ -1,13 +1,18 @@
 # textdomain: jc_memorial_blocks
 2025 Memorial Block=Bloc commémoratif 2025
 2026 Memorial Block=Bloc commémoratif 2026
+2027 Memorial Block=Bloc commémoratif 2027
 Enable or disable memorial block sounds.=Activer ou désactiver les sons des blocs commémoratifs.
 Player not found.=Joueur introuvable.
-Memorial block sounds disabled.=Les sons des blocs commémoratifs sont désactivés.
-Memorial block sounds enabled.=Les sons des blocs commémoratifs sont activés.
+Memorial block sounds disabled.=Sons des blocs commémoratifs désactivés.
+Memorial block sounds enabled.=Sons des blocs commémoratifs activés.
 Usage: /memorial_sounds <on|off>=Utilisation : /memorial_sounds <on|off>
 Memorial block sounds can be disabled with /memorial_sounds off.=Les sons des blocs commémoratifs peuvent être désactivés avec /memorial_sounds off.
-This setting is saved after you leave the game.=Ce réglage est enregistré après avoir quitté le jeu.
-Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Place ceci dans la ville pour montrer que tu aimes le Just Test original. SOUVIENS-TOI DU TEST !
-This is a dedication block to your ideas, your server, and you.=Ce bloc est dédié à tes idées, à ton serveur et à toi.
-WE MISS AND LOVE YOU!=TU NOUS MANQUES ET NOUS T'AIMONS !
+This setting is saved after you leave the game.=Ce paramètre est enregistré lorsque vous quittez le jeu.
+Show this around town to show you love the original Just Test. REMEMBER THE TEST.=Affichez ceci dans la ville pour montrer votre amour pour le Just Test original. SOUVENEZ-VOUS DU TEST.
+This is a dedication block to your ideas, your server, and you.=Ce bloc est dédié à vos idées, à votre serveur et à vous.
+WE MISS AND LOVE YOU!=VOUS NOUS MANQUEZ ET NOUS VOUS AIMONS !
+Your name is now hidden until you leave the server.=Votre nom est maintenant masqué jusqu'à ce que vous quittiez le serveur.
+Memorial countdown cancelled.=Le compte à rebours commémoratif a été annulé.
+Your name will be hidden in 5 seconds. Step away to cancel.=Votre nom sera masqué dans 5 secondes. Éloignez-vous pour annuler.
+Your name will be hidden in @1 seconds.=Votre nom sera masqué dans @1 secondes.

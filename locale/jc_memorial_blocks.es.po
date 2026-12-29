@@ -6,10 +6,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "2025 Memorial Block"
-msgstr "Bloque Conmemorativo de 2025"
+msgstr "Bloque conmemorativo de 2025"
 
 msgid "2026 Memorial Block"
-msgstr "Bloque Conmemorativo de 2026"
+msgstr "Bloque conmemorativo de 2026"
+
+msgid "2027 Memorial Block"
+msgstr "Bloque conmemorativo de 2027"
 
 msgid "Enable or disable memorial block sounds."
 msgstr "Activar o desactivar los sonidos de los bloques conmemorativos."
@@ -18,10 +21,10 @@ msgid "Player not found."
 msgstr "Jugador no encontrado."
 
 msgid "Memorial block sounds disabled."
-msgstr "Los sonidos de los bloques conmemorativos están desactivados."
+msgstr "Sonidos de los bloques conmemorativos desactivados."
 
 msgid "Memorial block sounds enabled."
-msgstr "Los sonidos de los bloques conmemorativos están activados."
+msgstr "Sonidos de los bloques conmemorativos activados."
 
 msgid "Usage: /memorial_sounds <on|off>"
 msgstr "Uso: /memorial_sounds <on|off>"
@@ -30,13 +33,25 @@ msgid "Memorial block sounds can be disabled with /memorial_sounds off."
 msgstr "Los sonidos de los bloques conmemorativos se pueden desactivar con /memorial_sounds off."
 
 msgid "This setting is saved after you leave the game."
-msgstr "Esta configuración se guarda después de salir del juego."
+msgstr "Esta configuración se guarda cuando sales del juego."
 
 msgid "Show this around town to show you love the original Just Test. REMEMBER THE TEST."
-msgstr "Muestra esto por la ciudad para demostrar que amas el Just Test original. ¡RECUERDA EL TEST!"
+msgstr "Muestra esto por la ciudad para demostrar cuánto quieres al Just Test original. RECUERDA EL TEST."
 
 msgid "This is a dedication block to your ideas, your server, and you."
 msgstr "Este es un bloque dedicado a tus ideas, tu servidor y a ti."
 
 msgid "WE MISS AND LOVE YOU!"
-msgstr "¡TE EXTRAÑAMOS Y TE QUEREMOS!"
+msgstr "¡LOS EXTRAÑAMOS Y LOS QUEREMOS!"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "Tu nombre ahora está oculto hasta que salgas del servidor."
+
+msgid "Memorial countdown cancelled."
+msgstr "Cuenta regresiva del memorial cancelada."
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "Tu nombre se ocultará en 5 segundos. Aléjate para cancelar."
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "Tu nombre se ocultará en @1 segundos."

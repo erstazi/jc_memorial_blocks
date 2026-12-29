@@ -6,10 +6,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "2025 Memorial Block"
-msgstr "Gedenkblock 2025"
+msgstr "2025-Gedenkblock"
 
 msgid "2026 Memorial Block"
-msgstr "Gedenkblock 2026"
+msgstr "2026-Gedenkblock"
+
+msgid "2027 Memorial Block"
+msgstr "2027-Gedenkblock"
 
 msgid "Enable or disable memorial block sounds."
 msgstr "Gedenkblock-Sounds aktivieren oder deaktivieren."
@@ -27,16 +30,28 @@ msgid "Usage: /memorial_sounds <on|off>"
 msgstr "Verwendung: /memorial_sounds <on|off>"
 
 msgid "Memorial block sounds can be disabled with /memorial_sounds off."
-msgstr "Die Sounds der Gedenkblöcke können mit /memorial_sounds off deaktiviert werden."
+msgstr "Gedenkblock-Sounds können mit /memorial_sounds off deaktiviert werden."
 
 msgid "This setting is saved after you leave the game."
-msgstr "Diese Einstellung wird gespeichert, nachdem du das Spiel verlassen hast."
+msgstr "Diese Einstellung wird gespeichert, wenn du das Spiel verlässt."
 
 msgid "Show this around town to show you love the original Just Test. REMEMBER THE TEST."
-msgstr "Stelle dies in der Stadt auf, um zu zeigen, dass du das originale Just Test liebst. DENK AN DEN TEST!"
+msgstr "Zeige dies in der Stadt, um deine Liebe zum ursprünglichen Just Test zu zeigen. ERINNERT EUCH AN DEN TEST."
 
 msgid "This is a dedication block to your ideas, your server, and you."
-msgstr "Dieser Block ist deinen Ideen, deinem Server und dir gewidmet."
+msgstr "Dieser Widmungsblock ist deinen Ideen, deinem Server und dir gewidmet."
 
 msgid "WE MISS AND LOVE YOU!"
-msgstr "WIR VERMISSEN DICH UND HABEN DICH LIEB!"
+msgstr "WIR VERMISSEN UND LIEBEN EUCH!"
+
+msgid "Your name is now hidden until you leave the server."
+msgstr "Dein Name ist jetzt verborgen, bis du den Server verlässt."
+
+msgid "Memorial countdown cancelled."
+msgstr "Der Gedenk-Countdown wurde abgebrochen."
+
+msgid "Your name will be hidden in 5 seconds. Step away to cancel."
+msgstr "Dein Name wird in 5 Sekunden verborgen. Entferne dich, um abzubrechen."
+
+msgid "Your name will be hidden in @1 seconds."
+msgstr "Dein Name wird in @1 Sekunden verborgen."
