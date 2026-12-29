@@ -46,7 +46,7 @@ msgstr ""
 msgid "Your name is now hidden until you leave the server."
 msgstr ""
 
-msgid "Memorial countdown cancelled."
+msgid "2027 Memorial countdown cancelled."
 msgstr ""
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."

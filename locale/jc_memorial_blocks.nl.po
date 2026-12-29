@@ -47,8 +47,8 @@ msgstr "WE MISSEN EN HOUDEN VAN JULLIE!"
 msgid "Your name is now hidden until you leave the server."
 msgstr "Je naam is nu verborgen totdat je de server verlaat."
 
-msgid "Memorial countdown cancelled."
-msgstr "De herdenkingsteller is geannuleerd."
+msgid "2027 Memorial countdown cancelled."
+msgstr "Aftellen voor het 2027-herdenkingsblok geannuleerd."
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."
 msgstr "Je naam wordt over 5 seconden verborgen. Loop weg om te annuleren."

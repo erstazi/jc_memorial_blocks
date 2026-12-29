@@ -47,8 +47,8 @@ msgstr "МЫ СКУЧАЕМ ПО ВАМ И ЛЮБИМ ВАС!"
 msgid "Your name is now hidden until you leave the server."
 msgstr "Теперь ваше имя скрыто до выхода с сервера."
 
-msgid "Memorial countdown cancelled."
-msgstr "Обратный отсчёт памятника отменён."
+msgid "2027 Memorial countdown cancelled."
+msgstr "Обратный отсчёт памятного блока 2027 года отменён."
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."
 msgstr "Ваше имя будет скрыто через 5 секунд. Отойдите, чтобы отменить."

@@ -47,8 +47,8 @@ msgstr "SENTIMOS A VOSSA FALTA E GOSTAMOS MUITO DE VOCÊS!"
 msgid "Your name is now hidden until you leave the server."
 msgstr "O teu nome está agora oculto até saíres do servidor."
 
-msgid "Memorial countdown cancelled."
-msgstr "A contagem decrescente do memorial foi cancelada."
+msgid "2027 Memorial countdown cancelled."
+msgstr "Contagem decrescente do memorial de 2027 cancelada."
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."
 msgstr "O teu nome será ocultado dentro de 5 segundos. Afasta-te para cancelar."

@@ -47,8 +47,8 @@ msgstr "KOCHAMY CIĘ I TĘSKNIMY ZA TOBĄ!"
 msgid "Your name is now hidden until you leave the server."
 msgstr "Twoja nazwa gracza jest teraz ukryta, dopóki nie opuścisz serwera."
 
-msgid "Memorial countdown cancelled."
-msgstr "Odliczanie przy kamieniu pamiątkowym zostało anulowane."
+msgid "2027 Memorial countdown cancelled."
+msgstr "Odliczanie do Kamienia Pamiątkowego 2027 zostało anulowane."
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."
 msgstr "Twoja nazwa gracza zostanie ukryta za 5 sekund. Odejdź, aby anulować."

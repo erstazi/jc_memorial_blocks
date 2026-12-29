@@ -47,8 +47,8 @@ msgstr "我们想念你们，也爱着你们！"
 msgid "Your name is now hidden until you leave the server."
 msgstr "你的名字现在已隐藏，直到你退出服务器。"
 
-msgid "Memorial countdown cancelled."
-msgstr "纪念倒计时已取消。"
+msgid "2027 Memorial countdown cancelled."
+msgstr "2027 年纪念方块倒计时已取消。"
 
 msgid "Your name will be hidden in 5 seconds. Step away to cancel."
 msgstr "你的名字将在5秒后隐藏。离开此处即可取消。"
